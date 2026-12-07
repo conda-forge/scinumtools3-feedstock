@@ -6,8 +6,8 @@ package:
   version: {{ version }}
 
 source:
-  - url: https://github.com/vrtulka23/scinumtools3/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: 5fb1faa7490069f25d354ce064c9f6d7c4d107415e80117ada4508223f497bd5
+  - url: https://github.com/scinumtools/snt3/archive/refs/tags/v{{ version }}.tar.gz
+    sha256: cf1437019cf716defbdfb775c631a829a3046f7edbe94e1d465603174f519e43
   - url: https://github.com/vrtulka23/briefpp/archive/624aa478149a0fa0e7213bb7cfb6d19615d6e771.tar.gz
     sha256: aaac2a8a25f8a7bc11546038594eb9fef43bf560c0c0532a886c432d5e14de31
     folder: external/briefpp
