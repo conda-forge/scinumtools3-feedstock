@@ -1,5 +1,5 @@
 {% set name = "scinumtools3" %}
-{% set version = "0.11.1" %}
+{% set version = "0.12.1" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/vrtulka23/scinumtools3/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: b3430ba0f846b2da56d8390359916673e3733483c525a5ad562082f5d6f75db4
+    sha256: b1d945c02ea78e5c141b8a5ce53ebdbb582ee6dc44f942214cf18b560f949a27
   - url: https://github.com/vrtulka23/briefpp/archive/624aa478149a0fa0e7213bb7cfb6d19615d6e771.tar.gz
     sha256: aaac2a8a25f8a7bc11546038594eb9fef43bf560c0c0532a886c432d5e14de31
     folder: external/briefpp
